@@ -1,0 +1,39 @@
+from pathlib import Path
+
+# Membuat konten HTML sederhana
+html_content = """
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danur Love</title>
+</head>
+<body bgcolor="black" text="white">
+
+    <!-- Judul Website -->
+    <h1 align="center">Danur Love ❤️</h1>
+
+    <!-- Tulisan Berjalan -->
+    <marquee behavior="scroll" direction="left" scrollamount="8">
+        <h2 style="color: yellow;">I Love You So Much Danur ❤️</h2>
+    </marquee>
+
+    <!-- Isi Pesan -->
+    <div align="center">
+        <p style="font-size:18px; max-width:600px;">
+            Website sederhana ini dibuat khusus untuk Danur ❤️
+        </p>
+    </div>
+
+    <!-- Footer -->
+    <p align="center">&copy; 2025 Maman Suryaman</p>
+
+</body>
+</html>
+"""
+
+# Simpan file HTML
+output_path = Path("/mnt/data/index.html")
+output_path.write_text(html_content, encoding="utf-8")
+output_path
